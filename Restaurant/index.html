@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Dining | Fine Dining Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav">
+            <a href="#" class="logo">Lumière</a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#offers" class="nav-link">Offers</a></li>
+                <li><a href="#contact" class="nav-link">Reservations</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero animate-fade-in">
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in" style="animation-delay: 0.2s;">Taste the Art of Fine Dining</h1>
+            <p class="hero-subtitle animate-fade-in" style="animation-delay: 0.4s;">A CULINARY JOURNEY UNLIKE ANY OTHER
+            </p>
+            <a href="#menu" class="btn animate-fade-in" style="animation-delay: 0.6s;">View Menu</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container" style="text-align: center; max-width: 800px;">
+            <h2 class="reveal">Our Story</h2>
+            <div style="width: 60px; height: 2px; background: var(--color-accent); margin: 20px auto;"></div>
+            <p class="reveal" style="font-size: 1.1rem; color: var(--color-text-muted);">
+                Nestled in the heart of the city, Lumière offers a sanctuary for the senses.
+                Our team of world-class chefs creates dishes that are not just food, but edible art.
+                We believe in sustainable sourcing, flawless execution, and an atmosphere that whispers luxury.
+            </p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section" style="background: var(--color-primary-light);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 class="reveal">Curated Menu</h2>
+                <p class="reveal" style="color: var(--color-accent);">EXPERIENCE OUR SIGNATURE DISHES</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Steak -->
+                <div class="menu-item reveal">
+                    <img src="assets/steak.png" alt="Filet Mignon" class="menu-img">
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <span class="dish-name">Filet Mignon</span>
+                            <span class="price">$55</span>
+                        </div>
+                        <div class="rating">★★★★★ <span class="review-count">(128)</span></div>
+                        <p class="dish-desc">Prime beef tenderloin, red wine reduction, truffle mashed potatoes.</p>
+                    </div>
+                </div>
+
+                <!-- Pasta -->
+                <div class="menu-item reveal" style="transition-delay: 0.1s;">
+                    <img src="assets/pasta.png" alt="Truffle Pasta" class="menu-img">
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <span class="dish-name">Truffle Carbonara</span>
+                            <span class="price">$38</span>
+                        </div>
+                        <div class="rating">★★★★★ <span class="review-count">(96)</span></div>
+                        <p class="dish-desc">House-made tagliatelle, shaved black truffle, aged parmesan.</p>
+                    </div>
+                </div>
+
+                <!-- Dessert -->
+                <div class="menu-item reveal" style="transition-delay: 0.2s;">
+                    <img src="assets/dessert.png" alt="Chocolate Fondant" class="menu-img">
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <span class="dish-name">Midnight Fondant</span>
+                            <span class="price">$18</span>
+                        </div>
+                        <div class="rating">★★★★★ <span class="review-count">(215)</span></div>
+                        <p class="dish-desc">Dark chocolate, gold leaf, Madagascar vanilla bean ice cream.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="#" class="btn-outline reveal">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section id="offers" class="section offers">
+        <div class="container">
+            <div class="offer-card reveal">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Chef's Tasting Menu</h2>
+                <p style="margin-bottom: 2rem; font-size: 1.2rem;">7 Courses | Wine Pairing Available</p>
+                <p style="margin-bottom: 2rem; color: var(--color-text-light);">
+                    Embark on a gastronomic adventure curated personally by our Executive Chef.
+                    Available every Friday and Saturday evening.
+                </p>
+                <span style="display: block; font-size: 1.5rem; color: var(--color-accent); margin-bottom: 2rem;">$145
+                    per guest</span>
+                <a href="#contact" class="btn">Reserve Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 class="reveal">Reservations</h2>
+            </div>
+
+            <div class="contact-container">
+                <div class="reveal">
+                    <h3 style="margin-bottom: 1.5rem;">Contact Us</h3>
+                    <p style="margin-bottom: 1rem; color: var(--color-text-muted);">
+                        123 Culinary Avenue, Metropolis<br>
+                        (555) 123-4567<br>
+                        reservations@lumiere.com
+                    </p>
+                    <div style="margin-top: 2rem;">
+                        <h4 style="margin-bottom: 0.5rem; color: var(--color-text-light);">Hours</h4>
+                        <p style="color: var(--color-text-muted);">
+                            Tue - Sun: 5:00 PM - 11:00 PM<br>
+                            Mon: Closed
+                        </p>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" id="reservationForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="text" placeholder="Date & Time" required>
+                    <textarea rows="4" placeholder="Special Requests"></textarea>
+                    <button type="submit" class="btn" style="width: 100%;">Book Table</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <a href="#" class="logo" style="margin-bottom: 1rem; display: inline-block;">Lumière</a>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+            <p style="color: var(--color-text-muted); font-size: 0.8rem;">&copy; 2024 Lumière Dining. All rights
+                reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
